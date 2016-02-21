@@ -107,7 +107,7 @@ Examples:
 
 # Licensing
 
-Main AcCoRD files are copyright 2016 by Adam Noel under the "BSD Simplified" license. For full details of licensing, including use of third-party code, please see LICENSE.txt
+Main AcCoRD files are copyright 2016 by Adam Noel under the "New BSD" license. For full details of licensing, including use of third-party code, please see LICENSE.txt
 
 
 # Credits
