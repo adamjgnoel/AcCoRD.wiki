@@ -150,11 +150,11 @@ To import simulation output as a structure in MATLAB, use the accord_import func
 [data, config] = accord_import(FILENAME, SEEDRANGE, bWrite)
 
 where
-FILENAME - the output filename to load (including the relative path, if applicable, but excluding the '_SEEDX.txt' suffix)
-SEEDRANGE - a vector specifying the seed values to import (each seed value corresponds to one pair of output files)
-bWrite - switch to write the "data" and "config" structures to a MATLAB mat-file named CONFIG_NAME_out.mat in the "matlab" directory, where CONFIG_NAME is the name of the configuration file that was originally used to run the simulation.
-data - output structure of simulation data
-config - output structure with the parameters of the configuration file used to run the simulation
+* FILENAME - the output filename to load (including the relative path, if applicable, but excluding the '_SEEDX.txt' suffix)
+* SEEDRANGE - a vector specifying the seed values to import (each seed value corresponds to one pair of output files)
+* bWrite - switch to write the "data" and "config" structures to a MATLAB mat-file named CONFIG_NAME_out.mat in the "matlab" directory, where CONFIG_NAME is the name of the configuration file that was originally used to run the simulation.
+* data - output structure of simulation data
+* config - output structure with the parameters of the configuration file used to run the simulation
 
 accord_import will use the summary file to learn the name of the original configuration file and will search for that file in the current directory, then in the "config", "../config/", "../", "../../", and "../../config" directories (and in that order). If a file with a matching configuration filename cannot be found, then "config" will be an empty array.
 
